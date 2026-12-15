@@ -1,0 +1,45 @@
+EXERCISE 2: DESIGN THE SNEAKER DROPS API
+
+PROJECT: sneaker-drops-design
+
+
+TASK 4: FIVE API OPERATIONS
+
+1. Read all sneakers
+GET /sneakers -> 200
+
+2. Read one sneaker
+GET /sneakers/1 -> 200
+
+3. Create a new sneaker
+POST /sneakers -> 201
+
+4. Update an existing sneaker
+PUT /sneakers/1 -> 200
+
+5. Delete a sneaker
+DELETE /sneakers/1 -> 204
+
+
+TASK 5: FAILED API REQUESTS
+
+1. Request a sneaker that does not exist
+GET /sneakers/999 -> 404
+
+2. Send a body that is not valid JSON
+POST /sneakers -> 400
+
+3. Create a sneaker with a blank model
+POST /sneakers -> 400
+
+
+TASK 6: SEARCH AND FILTER ADDRESSES
+
+1. Search sneakers by brand
+GET /sneakers?brand=Nike -> 200
+
+2. Search sneakers by price
+GET /sneakers?maxPrice=150 -> 200
+
+3. Get all sneakers belonging to brand 3
+GET /brands/3/sneakers -> 200
